@@ -50,7 +50,7 @@ public class App {
                         System.out.println("Tehtaasta " + factory.getName() + " löytyy seuraavat koneet:");
 
                         for(Machine mach : factory.getMachines()) {
-                            System.out.println("Koneen tiedot: " + mach.getMachineDetails());
+                            System.out.println(mach.getMachineDetails());
                             System.out.println();
                             
 
